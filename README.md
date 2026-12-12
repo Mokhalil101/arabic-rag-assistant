@@ -73,12 +73,12 @@ It uses a **hybrid retrieval pipeline** (Dense Retrieval + BM25), merges results
   <tr>
     <td align="center" width="50%">
       <b>✅ Successful answer with source references</b><br/><br/>
-      <img src="screenshots/answer-found.webp" alt="Successful Answer" width="100%"/>
+      <img src="Screenshots/answer-found.webp" alt="Successful Answer" width="100%"/>
       <br/><sub>The assistant retrieves relevant passages and answers with supporting sources.</sub>
     </td>
     <td align="center" width="50%">
       <b>🛑 Insufficient information handling</b><br/><br/>
-      <img src="screenshots/no-answer-found.webp" alt="Insufficient Information Handling" width="100%"/>
+      <img src="Screenshots/no-answer-found.webp" alt="Insufficient Information Handling" width="100%"/>
       <br/><sub>When sources are not enough, it says so instead of guessing.</sub>
     </td>
   </tr>
