@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root { height: 100%; }
+body { @apply bg-white text-ink font-sans antialiased; line-height: 1.8; }
+:focus-visible { outline: 2px solid #0f4454; outline-offset: 2px; }
+.on-forest :focus-visible { outline-color: #cab5a7; }
+.answer-text { white-space: pre-wrap; overflow-wrap: anywhere; }
+bdi, .ltr { unicode-bidi: isolate; }

@@ -1,0 +1,45 @@
+{
+  "available": true,
+  "generated_at": "2026-12-12T16:18:25.776278+00:00",
+  "num_queries": 30,
+  "k": 5,
+  "final_k": 4,
+  "embedding_model": "intfloat/multilingual-e5-base",
+  "reranker_model": "BAAI/bge-reranker-v2-m3",
+  "llm_model": null,
+  "configs": {
+    "dense": {
+      "retrieval": {
+        "recall@5": 0.8667,
+        "precision@5": 0.1733,
+        "mrr": 0.7561,
+        "ndcg@5": 0.7774,
+        "context_precision": 0.7472,
+        "context_recall": 0.8667
+      },
+      "generation": null
+    },
+    "hybrid": {
+      "retrieval": {
+        "recall@5": 0.9667,
+        "precision@5": 0.1933,
+        "mrr": 0.8456,
+        "ndcg@5": 0.8724,
+        "context_precision": 0.8333,
+        "context_recall": 0.9333
+      },
+      "generation": null
+    },
+    "hybrid_rerank": {
+      "retrieval": {
+        "recall@5": 0.9333,
+        "precision@5": 0.1867,
+        "mrr": 0.9373,
+        "ndcg@5": 0.9333,
+        "context_precision": 0.9333,
+        "context_recall": 0.9333
+      },
+      "generation": null
+    }
+  }
+}
